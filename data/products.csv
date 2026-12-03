@@ -1,0 +1,201 @@
+SKU,Category,Product Name,Specification,Unit,Brand,HSN Code,Purchase Price (INR),Selling Price (INR),Opening Stock,Product Description
+ELEC-0001,Wires & Cables,FR PVC Insulated Copper House Wire 1.0 sq mm,,1 coil,Polycab,,,,,"Flexible flame-retardant PVC insulated copper house wire, 1.0 sq mm."
+ELEC-0002,Wires & Cables,FR PVC Insulated Copper House Wire 1.5 sq mm,,1 coil,Finolex,,,,,"Flexible flame-retardant PVC insulated copper house wire, 1.5 sq mm."
+ELEC-0003,Wires & Cables,FR PVC Insulated Copper House Wire 2.5 sq mm,,1 coil,KEI,,,,,"Flexible flame-retardant PVC insulated copper house wire, 2.5 sq mm."
+ELEC-0004,Wires & Cables,FR PVC Insulated Copper House Wire 4.0 sq mm,,1 coil,RR Kabel,,,,,"Flexible flame-retardant PVC insulated copper house wire, 4 sq mm."
+ELEC-0005,Wires & Cables,FR PVC Insulated Copper House Wire 6.0 sq mm,,1 coil,Polycab,,,,,"Flexible flame-retardant PVC insulated copper house wire, 6 sq mm."
+ELEC-0006,Wires & Cables,FRLS Flame-Retardant Copper House Wire 1.0 sq mm,,1 coil,Finolex,,,,,FRLS insulated copper wire for suitable internal electrical wiring.
+ELEC-0007,Wires & Cables,FRLS Flame-Retardant Copper House Wire 1.5 sq mm,,1 coil,KEI,,,,,FRLS insulated copper wire for suitable internal electrical wiring.
+ELEC-0008,Wires & Cables,FRLS Flame-Retardant Copper House Wire 2.5 sq mm,,1 coil,RR Kabel,,,,,FRLS insulated copper wire for suitable internal electrical wiring.
+ELEC-0009,Wires & Cables,2-Core Flexible Multistrand Copper Cable (1.5 sq mm),,1 metre,Polycab,,,,,Two-core flexible copper cable for compatible electrical connections.
+ELEC-0010,Wires & Cables,3-Core Flexible Multistrand Copper Cable (2.5 sq mm),,1 metre,Finolex,,,,,Three-core flexible copper cable for compatible electrical connections.
+ELEC-0011,Switches & Sockets,1-Module 1-Way Modular Electrical Switch,,1 piece,Anchor,,,,,Modular 1-way electrical switch for compatible modular plates.
+ELEC-0012,Switches & Sockets,2-Module 1-Way Modular Electrical Switch,,1 piece,Legrand,,,,,Modular 1-way electrical switch for compatible modular plates.
+ELEC-0013,Switches & Sockets,1-Module 2-Way Modular Staircase Switch,,1 piece,Schneider Electric,,,,,Modular 2-way electrical switch for compatible modular plates.
+ELEC-0014,Switches & Sockets,16A Heavy-Duty Power Modular Switch,,1 piece,GM,,,,,Heavy-duty modular switch for suitable 16A applications.
+ELEC-0015,Switches & Sockets,6A 3-Pin Modular Power Socket,,1 piece,Anchor,,,,,Modular 3-pin socket for compatible plugs.
+ELEC-0016,Switches & Sockets,16A 3-Pin Heavy-Duty Modular Socket,,1 piece,Legrand,,,,,Modular 16A 3-pin socket for compatible high-load appliances.
+ELEC-0017,Switches & Sockets,Modular Doorbell Bell-Push Switch,,1 piece,GM,,,,,Momentary modular push switch for doorbell circuits.
+ELEC-0018,Switches & Sockets,Modular Ceiling Fan Speed Regulator,,1 piece,Havells,,,,,Modular fan speed regulator; verify load and compatibility.
+ELEC-0019,Switches & Sockets,Modular USB Wall Charging Socket,,1 piece,Schneider Electric,,,,,Modular USB charging outlet; verify output and device compatibility.
+ELEC-0020,Switches & Sockets,Modular Blank Switchboard Filler Plate,,1 piece,Anchor,,,,,Blank modular plate for unused module openings.
+ELEC-0021,MCB/RCCB/Distribution,Single-Pole Miniature Circuit Breaker (SP MCB) 6A,,1 piece,Schneider Electric,,,,,"Single-pole miniature circuit breaker, 6A rating."
+ELEC-0022,MCB/RCCB/Distribution,Single-Pole Miniature Circuit Breaker (SP MCB) 10A,,1 piece,Havells,,,,,"Single-pole miniature circuit breaker, 10A rating."
+ELEC-0023,MCB/RCCB/Distribution,Single-Pole Miniature Circuit Breaker (SP MCB) 16A,,1 piece,Siemens,,,,,"Single-pole miniature circuit breaker, 16A rating."
+ELEC-0024,MCB/RCCB/Distribution,Single-Pole Miniature Circuit Breaker (SP MCB) 20A,,1 piece,ABB,,,,,"Single-pole miniature circuit breaker, 20A rating."
+ELEC-0025,MCB/RCCB/Distribution,Single-Pole Miniature Circuit Breaker (SP MCB) 32A,,1 piece,Schneider Electric,,,,,"Single-pole miniature circuit breaker, 32A rating."
+ELEC-0026,MCB/RCCB/Distribution,Double-Pole Miniature Circuit Breaker (DP MCB) 32A,,1 piece,Havells,,,,,"Double-pole miniature circuit breaker, 32A rating."
+ELEC-0027,MCB/RCCB/Distribution,Triple-Pole Miniature Circuit Breaker (TP MCB) 40A,,1 piece,Siemens,,,,,"Triple-pole miniature circuit breaker, 40A rating."
+ELEC-0028,MCB/RCCB/Distribution,2-Pole Residual Current Circuit Breaker (RCCB) 40A 30mA,,1 piece,ABB,,,,,Two-pole residual current circuit breaker; confirm type and rating.
+ELEC-0029,MCB/RCCB/Distribution,4-Pole Residual Current Circuit Breaker (RCCB) 63A 30mA,,1 piece,Schneider Electric,,,,,Four-pole residual current circuit breaker; confirm type and rating.
+ELEC-0030,MCB/RCCB/Distribution,8-Way SPN Distribution Board Enclosure,,1 piece,Havells,,,,,Single-phase distribution board enclosure for compatible protective devices.
+ELEC-0031,Lighting,9W Standard LED Light Bulb,,1 piece,Philips,,,,,LED bulb for compatible lamp holder and supply voltage.
+ELEC-0032,Lighting,12W High-Efficiency LED Light Bulb,,1 piece,Wipro,,,,,LED bulb for compatible lamp holder and supply voltage.
+ELEC-0033,Lighting,15W High-Output LED Light Bulb,,1 piece,Havells,,,,,LED bulb for compatible lamp holder and supply voltage.
+ELEC-0034,Lighting,20W Linear LED Batten Light,,1 piece,Crompton,,,,,Linear LED batten for indoor general lighting.
+ELEC-0035,Lighting,22W Linear LED Tube Light Batten,,1 piece,Philips,,,,,LED tube/batten for compatible fixture and electrical connection.
+ELEC-0036,Lighting,6W Round Recessed LED Ceiling Panel Light,,1 piece,Wipro,,,,,Recessed round LED panel light; check cut-out dimensions.
+ELEC-0037,Lighting,12W Round Recessed LED Ceiling Panel Light,,1 piece,Havells,,,,,Recessed round LED panel light; check cut-out dimensions.
+ELEC-0038,Lighting,15W Recessed Ceiling LED Downlight,,1 piece,Crompton,,,,,LED downlight for suitable ceiling installation.
+ELEC-0039,Lighting,50W Outdoor Waterproof LED Floodlight,,1 piece,Philips,,,,,Outdoor LED floodlight; check IP rating and mounting.
+ELEC-0040,Lighting,50W Outdoor Pole-Mount LED Street Light,,1 piece,Wipro,,,,,LED streetlight for suitable outdoor pole installation.
+ELEC-0041,Fans & Ventilation,1200 mm Residential Ceiling Fan,,1 piece,Crompton,,,,,"1200 mm ceiling fan; verify sweep, mounting and electrical rating."
+ELEC-0042,Fans & Ventilation,900 mm Compact Ceiling Fan,,1 piece,Havells,,,,,900 mm ceiling fan for suitable room size.
+ELEC-0043,Fans & Ventilation,1200 mm Energy-Efficient BLDC Ceiling Fan,,1 piece,Orient,,,,,Energy-efficient BLDC ceiling fan; verify remote and features.
+ELEC-0044,Fans & Ventilation,1200 mm Decorative Indoor Ceiling Fan,,1 piece,Usha,,,,,Decorative ceiling fan for indoor use.
+ELEC-0045,Fans & Ventilation,400 mm Wall-Mounted Cooling Fan,,1 piece,Crompton,,,,,400 mm wall-mounted fan.
+ELEC-0046,Fans & Ventilation,400 mm Portable Table Cooling Fan,,1 piece,Usha,,,,,Portable table fan for indoor ventilation.
+ELEC-0047,Fans & Ventilation,150 mm Kitchen & Bathroom Exhaust Fan,,1 piece,Havells,,,,,150 mm exhaust fan for suitable wall/window opening.
+ELEC-0048,Fans & Ventilation,200 mm Heavy-Duty Exhaust Ventilation Fan,,1 piece,Crompton,,,,,200 mm exhaust fan for suitable wall/window opening.
+ELEC-0049,Fans & Ventilation,400 mm Portable Pedestal Stand Fan,,1 piece,Orient,,,,,400 mm pedestal fan for portable air circulation.
+ELEC-0050,Fans & Ventilation,2.5 MFD Ceiling Fan Motor Capacitor,,1 piece,Havells,,,,,Fan capacitor; match capacitance and voltage to appliance specification.
+ELEC-0051,Conduits & Accessories,20 mm Rigid PVC Electrical Conduit Pipe,,1 length,AKG,,,,,20 mm PVC electrical conduit for protected cable routing.
+ELEC-0052,Conduits & Accessories,25 mm Rigid PVC Electrical Conduit Pipe,,1 length,Precision,,,,,25 mm PVC electrical conduit for protected cable routing.
+ELEC-0053,Conduits & Accessories,20 mm Flexible PVC Electrical Conduit,,1 metre,AKG,,,,,Flexible conduit for suitable cable protection applications.
+ELEC-0054,Conduits & Accessories,20 mm PVC Electrical Conduit Bend Fitting,,1 piece,Precision,,,,,20 mm conduit bend fitting.
+ELEC-0055,Conduits & Accessories,20 mm PVC Conduit Socket Coupler,,1 piece,AKG,,,,,20 mm conduit coupler.
+ELEC-0056,Conduits & Accessories,4-Way PVC Conduit Junction Box,,1 piece,Precision,,,,,Four-way junction box for compatible conduit installations.
+ELEC-0057,Conduits & Accessories,20 mm PVC Conduit Inspection Bend,,1 piece,AKG,,,,,20 mm inspection bend for conduit routing.
+ELEC-0058,Conduits & Accessories,20 mm PVC Conduit Mounting Saddles,,1 packet,Precision,,,,,Conduit saddles for securing 20 mm conduit.
+ELEC-0059,Conduits & Accessories,200 mm Nylon Cable Ties Assorted Pack,,1 packet,HellermannTyton,,,,,200 mm cable ties for cable bundling and organization.
+ELEC-0060,Conduits & Accessories,Assorted Electrical Cable Entry Glands,,1 packet,Elmex,,,,,Cable glands for suitable cable entry and enclosure applications.
+ELEC-0061,Plugs/Tops/Extensions,6A 2-Pin Electrical Plug Top,,1 piece,Anchor,,,,,6A plug top for compatible low-current appliances.
+ELEC-0062,Plugs/Tops/Extensions,6A 3-Pin Standard Electrical Plug Top,,1 piece,GM,,,,,6A three-pin plug top for compatible socket outlets.
+ELEC-0063,Plugs/Tops/Extensions,16A 3-Pin Heavy-Duty Power Plug Top,,1 piece,Havells,,,,,16A three-pin plug top for compatible high-load appliances.
+ELEC-0064,Plugs/Tops/Extensions,6A 3-Socket Electrical Extension Board,,1 piece,GM,,,,,Extension board with three 6A outlets; verify overload protection.
+ELEC-0065,Plugs/Tops/Extensions,6A 4-Socket Electrical Extension Board,,1 piece,Anchor,,,,,Extension board with four 6A outlets; verify ratings.
+ELEC-0066,Plugs/Tops/Extensions,16A Heavy-Duty Power Extension Strip,,1 piece,Havells,,,,,16A power strip for compatible high-load applications.
+ELEC-0067,Plugs/Tops/Extensions,Universal Travel Power Plug Adapter,,1 piece,GM,,,,,Travel adapter; check plug standard and electrical rating.
+ELEC-0068,Plugs/Tops/Extensions,PVC 2-Pin Appliance Plug Top,,1 piece,Anchor,,,,,PVC two-pin plug top for compatible appliances.
+ELEC-0069,Plugs/Tops/Extensions,Multi-Outlet Electrical Socket Plug Adapter,,1 piece,GM,,,,,Multi-outlet adapter; observe total load rating.
+ELEC-0070,Plugs/Tops/Extensions,16A Heavy-Duty Industrial Rubber Power Plug,,1 piece,Havells,,,,,Industrial plug for compatible 16A connector systems.
+ELEC-0071,Motor & Pump Accessories,25 MFD Single-Phase Motor Run Capacitor,,1 piece,Crompton,,,,,"Motor capacitor; match capacitance, voltage and duty rating."
+ELEC-0072,Motor & Pump Accessories,36 MFD Single-Phase Motor Run Capacitor,,1 piece,Havells,,,,,"Motor capacitor; match capacitance, voltage and duty rating."
+ELEC-0073,Motor & Pump Accessories,3-Core Submersible Flat Pump Cable,,1 metre,Polycab,,,,,Three-core cable intended for suitable submersible pump installations.
+ELEC-0074,Motor & Pump Accessories,Automatic Water-Level Float Switch,,1 piece,Texmo,,,,,Float switch for compatible water-level control applications.
+ELEC-0075,Motor & Pump Accessories,1 HP Single-Phase Electrical Motor Starter,,1 piece,L&T,,,,,Motor starter suitable for compatible motor ratings.
+ELEC-0076,Motor & Pump Accessories,2 HP Electrical Motor Starter,,1 piece,Siemens,,,,,Motor starter suitable for compatible motor ratings.
+ELEC-0077,Motor & Pump Accessories,3 HP Direct-On-Line (DOL) Motor Starter,,1 piece,L&T,,,,,Direct-on-line starter; verify motor current and protection settings.
+ELEC-0078,Motor & Pump Accessories,Automatic Water Pump Pressure Switch,,1 piece,Texmo,,,,,Pressure switch for compatible pump control systems.
+ELEC-0079,Motor & Pump Accessories,Electrical Water Pump Control Panel,,1 piece,L&T,,,,,"Pump control panel; confirm phase, motor rating and protection."
+ELEC-0080,Motor & Pump Accessories,Submersible Borewell Pump Control Box,,1 piece,Texmo,,,,,Control box for compatible submersible pump models.
+ELEC-0081,Electrical Protection & Control,1 kVA Automatic Voltage Stabilizer,,1 piece,V-Guard,,,,,Voltage stabilizer; select according to appliance load and input range.
+ELEC-0082,Electrical Protection & Control,2 kVA Heavy-Duty Voltage Stabilizer,,1 piece,V-Guard,,,,,Voltage stabilizer; select according to appliance load and input range.
+ELEC-0083,Electrical Protection & Control,Digital Voltage Monitoring & Protection Relay,,1 piece,Schneider Electric,,,,,Voltage monitoring/protection device; confirm operating range.
+ELEC-0084,Electrical Protection & Control,40A Single-Phase Manual Changeover Switch,,1 piece,Havells,,,,,Manual changeover switch for compatible single-phase supply.
+ELEC-0085,Electrical Protection & Control,63A Three-Phase Main Changeover Switch,,1 piece,L&T,,,,,"Changeover switch; verify poles, current and application."
+ELEC-0086,Electrical Protection & Control,9A Industrial Power Contactor,,1 piece,Schneider Electric,,,,,Power contactor; verify coil voltage and utilization category.
+ELEC-0087,Electrical Protection & Control,18A Industrial Power Contactor,,1 piece,Siemens,,,,,Power contactor; verify coil voltage and utilization category.
+ELEC-0088,Electrical Protection & Control,Industrial Thermal Overload Protection Relay,,1 piece,ABB,,,,,Thermal overload relay; select matching current range and contactor.
+ELEC-0089,Electrical Protection & Control,Programmable Digital Control Timer Switch,,1 piece,Siemens,,,,,Digital timer for compatible control circuits.
+ELEC-0090,Electrical Protection & Control,Three-Phase Phase Failure Protection Relay,,1 piece,L&T,,,,,Phase monitoring relay for suitable three-phase systems.
+ELEC-0091,Distribution & Panel Accessories,12-Way SPN Distribution Panel Busbar,,1 piece,Havells,,,,,Busbar for compatible SPN distribution board.
+ELEC-0092,Distribution & Panel Accessories,12-Way TPN Three-Phase Distribution Busbar,,1 piece,Schneider Electric,,,,,Busbar for compatible TPN distribution board.
+ELEC-0093,Distribution & Panel Accessories,12-Way Panel Wiring Neutral Terminal Link,,1 piece,Elmex,,,,,Neutral link terminal assembly for panel wiring.
+ELEC-0094,Distribution & Panel Accessories,12-Way Panel Wiring Earth Terminal Link,,1 piece,Elmex,,,,,Earth link terminal assembly for panel wiring.
+ELEC-0095,Distribution & Panel Accessories,1-Metre Control Panel Mounting DIN Rail,,1 piece,Elmex,,,,,DIN rail for mounting compatible modular devices.
+ELEC-0096,Distribution & Panel Accessories,2.5 sq mm DIN-Rail Panel Terminal Block,,1 piece,Elmex,,,,,Terminal block for suitable panel wiring conductor size.
+ELEC-0097,Distribution & Panel Accessories,6 sq mm DIN-Rail Panel Terminal Block,,1 piece,Elmex,,,,,Terminal block for suitable panel wiring conductor size.
+ELEC-0098,Distribution & Panel Accessories,Electrical Enclosure Panel Cooling Fan,,1 piece,Rittal,,,,,Panel ventilation fan; verify cut-out and supply voltage.
+ELEC-0099,Distribution & Panel Accessories,Red Control Panel Indicator Lamp,,1 piece,Siemens,,,,,Red panel indicator lamp for compatible control voltage.
+ELEC-0100,Distribution & Panel Accessories,Green Control Panel Push Button Switch,,1 piece,Schneider Electric,,,,,Green panel push button for compatible control circuit.
+ELEC-0101,Earthing & Lightning Protection,1.2 m Copper-Bonded Earthing Electrode Rod,,1 piece,nVent ERICO,,,,,Copper-bonded earth electrode for suitable earthing systems.
+ELEC-0102,Earthing & Lightning Protection,Galvanized Iron (GI) Earthing Electrode,,1 piece,JMV,,,,,GI earth electrode for suitable earthing systems.
+ELEC-0103,Earthing & Lightning Protection,Conductive Earthing Backfill Enhancement Compound,,1 bag,JMV,,,,,Earthing backfill compound; follow product and installation instructions.
+ELEC-0104,Earthing & Lightning Protection,25 x 3 mm Copper Earthing & Bonding Strip,,1 metre,nVent ERICO,,,,,Copper strip for suitable earthing/bonding applications.
+ELEC-0105,Earthing & Lightning Protection,25 x 3 mm GI Earthing & Bonding Strip,,1 metre,JMV,,,,,GI strip for suitable earthing/bonding applications.
+ELEC-0106,Earthing & Lightning Protection,Lightning Protection Arrester Air Terminal,,1 piece,nVent ERICO,,,,,Lightning protection air terminal; design and install to applicable standards.
+ELEC-0107,Earthing & Lightning Protection,Earthing Pit Inspection Chamber Cover,,1 piece,JMV,,,,,Inspection chamber cover for earthing pit access.
+ELEC-0108,Earthing & Lightning Protection,Earthing Electrode & Conductor Ground Clamp,,1 piece,nVent ERICO,,,,,Clamp for compatible earthing conductor/electrode connection.
+ELEC-0109,Earthing & Lightning Protection,6 sq mm Green Insulated Copper Earth Wire,,1 metre,Polycab,,,,,"Green insulated copper earth conductor, 6 sq mm."
+ELEC-0110,Earthing & Lightning Protection,Digital Earth Ground Resistance Tester,,1 piece,Meco,,,,,Instrument for earth resistance testing; follow instrument instructions.
+ELEC-0111,Tools & Testers,Handheld Digital Electrical Multimeter,,1 piece,Meco,,,,,Digital multimeter; use within its rated measurement category.
+ELEC-0112,Tools & Testers,Digital Current Measurement Clamp Meter,,1 piece,Fluke,,,,,Clamp meter for suitable current measurement applications.
+ELEC-0113,Tools & Testers,Non-Contact AC Voltage Detector Pen,,1 piece,Fluke,,,,,Non-contact voltage detector; verify absence of voltage with approved procedure.
+ELEC-0114,Tools & Testers,500V Insulation Resistance Tester,,1 piece,Kyoritsu,,,,,Insulation resistance tester for suitable electrical testing.
+ELEC-0115,Tools & Testers,Precision Electrician Wire Stripper Tool,,1 piece,Bosch,,,,,Hand tool for stripping compatible wire sizes.
+ELEC-0116,Tools & Testers,Heavy-Duty Electrical Cable Cutter,,1 piece,Bosch,,,,,Cable cutting tool for compatible conductor sizes.
+ELEC-0117,Tools & Testers,Modular Terminal Lug Crimping Tool,,1 piece,Kyoritsu,,,,,Crimping tool for compatible terminals and wire sizes.
+ELEC-0118,Tools & Testers,Insulated Electrician Screwdriver Tool Set,,1 set,Bosch,,,,,Insulated screwdriver set for appropriate electrical work.
+ELEC-0119,Tools & Testers,Electrician Line Tester Screwdriver,,1 piece,Meco,,,,,Line tester screwdriver for basic indication; not a substitute for safe test equipment.
+ELEC-0120,Tools & Testers,Digital Illumination Lux Meter,,1 piece,Meco,,,,,Lux meter for measuring illuminance.
+ELEC-0121,Industrial Switchgear,63A 3-Pole Moulded Case Circuit Breaker (MCCB),,1 piece,Schneider Electric,,,,,Three-pole moulded-case circuit breaker; verify breaking capacity and settings.
+ELEC-0122,Industrial Switchgear,100A 3-Pole Moulded Case Circuit Breaker (MCCB),,1 piece,ABB,,,,,Three-pole moulded-case circuit breaker; verify breaking capacity and settings.
+ELEC-0123,Industrial Switchgear,160A 4-Pole Moulded Case Circuit Breaker (MCCB),,1 piece,Siemens,,,,,Four-pole moulded-case circuit breaker; verify breaking capacity and settings.
+ELEC-0124,Industrial Switchgear,25A Industrial AC Power Contactor,,1 piece,Siemens,,,,,AC contactor; confirm coil voltage and utilization category.
+ELEC-0125,Industrial Switchgear,40A Industrial AC Power Contactor,,1 piece,ABB,,,,,AC contactor; confirm coil voltage and utilization category.
+ELEC-0126,Industrial Switchgear,Contactor Add-On Auxiliary Contact Block,,1 piece,Schneider Electric,,,,,Auxiliary contact block compatible with specified contactor series.
+ELEC-0127,Industrial Switchgear,9–13A Industrial Thermal Overload Relay,,1 piece,L&T,,,,,Thermal overload relay with 9–13A range; verify compatibility.
+ELEC-0128,Industrial Switchgear,Industrial Control Push Button Station,,1 piece,Siemens,,,,,Industrial push-button station for suitable control circuits.
+ELEC-0129,Industrial Switchgear,Panel-Mount Rotary Selector Control Switch,,1 piece,Schneider Electric,,,,,Industrial selector switch for compatible panel mounting.
+ELEC-0130,Industrial Switchgear,32A High Rupturing Capacity (HRC) Fuse Link,,1 piece,L&T,,,,,"HRC fuse link; verify size, voltage and breaking capacity."
+ELEC-0131,Communication & Networking,Cat6 UTP Unshielded Twisted-Pair Network Cable,,1 box,D-Link,,,,,Category 6 UTP cable for structured network cabling.
+ELEC-0132,Communication & Networking,1 m Cat6 Ethernet Network Patch Cord,,1 piece,D-Link,,,,,One-metre Cat6 patch cord for Ethernet connections.
+ELEC-0133,Communication & Networking,Cat6 RJ45 Modular Crimp Connector Pack,,1 packet,D-Link,,,,,RJ45 connectors suitable for Cat6 cable and tooling.
+ELEC-0134,Communication & Networking,Cat6 RJ45 Network Keystone Jack Module,,1 piece,Legrand,,,,,Cat6-compatible keystone jack; verify termination standard.
+ELEC-0135,Communication & Networking,Modular Data & Network Wall Faceplate,,1 piece,Legrand,,,,,Faceplate for compatible data outlet modules.
+ELEC-0136,Communication & Networking,2-Pair Indoor Telephone Communication Cable,,1 metre,Finolex,,,,,Two-pair telephone cable for suitable low-voltage communication wiring.
+ELEC-0137,Communication & Networking,RG6 Coaxial RF & TV Signal Cable,,1 metre,Polycab,,,,,RG6 coaxial cable for compatible RF/video distribution.
+ELEC-0138,Communication & Networking,Coaxial RF & TV Antenna Signal Splitter,,1 piece,D-Link,,,,,RF splitter; check frequency range and port count.
+ELEC-0139,Communication & Networking,8-Port Desktop Ethernet Network Switch,,1 piece,D-Link,,,,,Eight-port Ethernet switch; verify speed and PoE requirements.
+ELEC-0140,Communication & Networking,PVC Low-Voltage Network & Data Wiring Duct,,1 length,Legrand,,,,,Cable duct for organized low-voltage/network wiring.
+ELEC-0141,Doorbells & Security,Wired Electronic Electrical Doorbell Chime,,1 piece,Havells,,,,,Electronic doorbell for compatible supply and installation.
+ELEC-0142,Doorbells & Security,Wireless Home Doorbell Chime Kit,,1 set,GM,,,,,Wireless doorbell kit; verify range and power requirements.
+ELEC-0143,Doorbells & Security,Home Video Door Phone Intercom Kit,,1 set,Godrej,,,,,Video door phone kit; confirm indoor/outdoor unit compatibility.
+ELEC-0144,Doorbells & Security,PIR Occupancy & Motion Sensor Switch,,1 piece,Schneider Electric,,,,,PIR occupancy/motion sensor for compatible lighting/control circuits.
+ELEC-0145,Doorbells & Security,Rechargeable LED Emergency Backup Light,,1 piece,Philips,,,,,Rechargeable emergency light; check backup duration and battery.
+ELEC-0146,Doorbells & Security,Fire Alarm System Smoke Detector,,1 piece,Honeywell,,,,,Smoke detector for compatible fire alarm system.
+ELEC-0147,Doorbells & Security,12V DC CCTV Camera Power Supply,,1 piece,Havells,,,,,12V DC CCTV power supply; verify channel count and load.
+ELEC-0148,Doorbells & Security,Security System Alarm Siren Hooter,,1 piece,Honeywell,,,,,Alarm siren for compatible security system.
+ELEC-0149,Doorbells & Security,Magnetic Door & Window Alarm Contact Sensor,,1 piece,Honeywell,,,,,Magnetic contact sensor for compatible alarm systems.
+ELEC-0150,Doorbells & Security,CCTV Camera Mounting Junction Box,,1 piece,Hikvision,,,,,Junction box compatible with specified camera mounting system.
+ELEC-0151,Heating & Appliances Electrical,1.5 kW Electric Immersion Water Heater Rod,,1 piece,Bajaj,,,,,Immersion heater; use with appropriate protection and safe operating practices.
+ELEC-0152,Heating & Appliances Electrical,3 kW Instant Electric Water Heater Geyser,,1 piece,Havells,,,,,"Instant water heater; confirm capacity, pressure and electrical requirements."
+ELEC-0153,Heating & Appliances Electrical,15-Litre Electric Storage Water Heater Geyser,,1 piece,V-Guard,,,,,15-litre storage water heater; confirm mounting and electrical requirements.
+ELEC-0154,Heating & Appliances Electrical,1000W Indoor Electric Room Heater,,1 piece,Bajaj,,,,,1000W room heater for suitable indoor use.
+ELEC-0155,Heating & Appliances Electrical,1.5-Litre Electric Water Kettle,,1 piece,Philips,,,,,1.5-litre electric kettle.
+ELEC-0156,Heating & Appliances Electrical,1000W Electric Clothes Iron,,1 piece,Bajaj,,,,,1000W electric iron.
+ELEC-0157,Heating & Appliances Electrical,Replacement Kitchen Chimney & Exhaust Hood Motor,,1 piece,Crompton,,,,,Replacement motor; verify exact appliance model and ratings.
+ELEC-0158,Heating & Appliances Electrical,Water Geyser Replacement Heating Element,,1 piece,Havells,,,,,"Replacement heating element; verify dimensions, wattage and compatibility."
+ELEC-0159,Heating & Appliances Electrical,Water Geyser Pressure-Relief Safety Valve,,1 piece,V-Guard,,,,,Safety valve for compatible water heater model and pressure rating.
+ELEC-0160,Heating & Appliances Electrical,Heavy-Duty Molded Appliance Power Supply Cord,,1 piece,Polycab,,,,,"Power cord assembly; verify conductor size, plug and appliance compatibility."
+ELEC-0161,Solar & Power Backup,100W Solar Photovoltaic (PV) Panel Module,,1 piece,Waaree,,,,,100W solar PV module; verify dimensions and electrical specifications.
+ELEC-0162,Solar & Power Backup,200W Solar Photovoltaic (PV) Panel Module,,1 piece,Adani Solar,,,,,200W solar PV module; verify dimensions and electrical specifications.
+ELEC-0163,Solar & Power Backup,20A Solar Panel Charge Controller,,1 piece,Luminous,,,,,20A solar charge controller; match system voltage and panel configuration.
+ELEC-0164,Solar & Power Backup,4 sq mm Solar DC Photovoltaic Cable,,1 metre,Polycab,,,,,"Solar-rated DC cable, 4 sq mm, for compatible PV installations."
+ELEC-0165,Solar & Power Backup,Solar PV MC4 Connector Pair,,1 pair,Waaree,,,,,PV connector pair compatible with cable and module connector type.
+ELEC-0166,Solar & Power Backup,1 kVA Off-Grid Solar Power Inverter,,1 piece,Luminous,,,,,Off-grid inverter; confirm battery voltage and load capacity.
+ELEC-0167,Solar & Power Backup,30W Integrated Solar LED Street Light,,1 piece,Wipro,,,,,Integrated solar street light; verify battery and autonomy specifications.
+ELEC-0168,Solar & Power Backup,900VA Home Power Backup UPS System,,1 piece,Microtek,,,,,Home UPS; verify battery compatibility and load capacity.
+ELEC-0169,Solar & Power Backup,1.5 kVA Sine-Wave Home Inverter,,1 piece,Luminous,,,,,Sine-wave inverter; verify battery bank and load requirements.
+ELEC-0170,Solar & Power Backup,150Ah Deep-Cycle Solar Backup Battery,,1 piece,Exide,,,,,"Solar-compatible battery; confirm chemistry, voltage and cycle-life specification."
+ELEC-0171,Battery & UPS Accessories,100Ah Tubular Inverter Battery,,1 piece,Exide,,,,,"Tubular battery; confirm voltage, dimensions and compatible inverter."
+ELEC-0172,Battery & UPS Accessories,150Ah Heavy-Duty Tubular Inverter Battery,,1 piece,Livguard,,,,,"Tubular battery; confirm voltage, dimensions and compatible inverter."
+ELEC-0173,Battery & UPS Accessories,12V 7Ah Sealed Maintenance-Free (SMF) Battery,,1 piece,Exide,,,,,12V 7Ah sealed maintenance-free battery for compatible equipment.
+ELEC-0174,Battery & UPS Accessories,12V 26Ah Sealed Maintenance-Free (SMF) Battery,,1 piece,Amaron,,,,,12V 26Ah sealed maintenance-free battery for compatible equipment.
+ELEC-0175,Battery & UPS Accessories,Battery Terminal Clamp & Connector Set,,1 set,Luminous,,,,,Battery terminal connector set for compatible cable and terminal sizes.
+ELEC-0176,Battery & UPS Accessories,25 sq mm Copper Battery Interconnect Cable,,1 metre,Polycab,,,,,"Battery interconnect cable, 25 sq mm; verify current and length requirements."
+ELEC-0177,Battery & UPS Accessories,UPS Mains Input Power Supply Cable,,1 piece,Microtek,,,,,UPS input cable; verify connector and current rating.
+ELEC-0178,Battery & UPS Accessories,UPS Backup Output Power Socket,,1 piece,Anchor,,,,,Socket outlet for compatible UPS output installation.
+ELEC-0179,Battery & UPS Accessories,Inverter Battery Distilled Water Top-Up Bottle,,1 piece,Exide,,,,,Battery maintenance accessory; use only where specified by battery maker.
+ELEC-0180,Battery & UPS Accessories,Heavy-Duty Inverter & Battery Storage Stand Rack,,1 piece,Livguard,,,,,Battery stand/rack sized for compatible battery dimensions.
+ELEC-0181,Electrical Hardware & Consumables,PVC Electrical Insulation Tape Roll,,1 roll,3M,,,,,PVC electrical insulation tape for suitable electrical insulation applications.
+ELEC-0182,Electrical Hardware & Consumables,Assorted Heat-Shrink Insulation Tubing Pack,,1 packet,3M,,,,,Heat-shrink tubing assortment for suitable cable insulation and protection.
+ELEC-0183,Electrical Hardware & Consumables,Electrical Grade Soldering Wire Roll,,1 roll,Bosch,,,,,Solder wire for suitable electrical/electronic repair work.
+ELEC-0184,Electrical Hardware & Consumables,6 sq mm Copper Cable Lug Terminal Pack,,1 packet,Elmex,,,,,Copper cable lugs for compatible conductor and stud sizes.
+ELEC-0185,Electrical Hardware & Consumables,16 sq mm Heavy-Duty Copper Cable Lug Pack,,1 packet,Elmex,,,,,Copper cable lugs for compatible conductor and stud sizes.
+ELEC-0186,Electrical Hardware & Consumables,Wire-End Insulated Ferrule Assortment Pack,,1 packet,Elmex,,,,,Wire-end ferrules for compatible conductor sizes and terminals.
+ELEC-0187,Electrical Hardware & Consumables,PVC Conductor Identification & Insulation Sleeves,,1 packet,3M,,,,,PVC sleeves for suitable conductor identification and insulation.
+ELEC-0188,Electrical Hardware & Consumables,Wall Plug & Mounting Screw Fastener Kit,,1 packet,Bosch,,,,,Fixing screws and wall plugs for suitable mounting applications.
+ELEC-0189,Electrical Hardware & Consumables,Electrical Contact Cleaner Maintenance Spray,,1 can,3M,,,,,Contact cleaner for suitable de-energized electrical equipment maintenance.
+ELEC-0190,Electrical Hardware & Consumables,Electrical Panel Wire & Cable Marker Set,,1 packet,Elmex,,,,,Cable markers for identification in electrical panels and wiring.
+ELEC-0191,Outdoor & Utility Lighting,12W Outdoor LED Garden Pathway Light,,1 piece,Havells,,,,,Outdoor garden light; verify IP rating and mounting method.
+ELEC-0192,Outdoor & Utility Lighting,15W Indoor/Outdoor LED Bulkhead Light,,1 piece,Crompton,,,,,Bulkhead light for suitable indoor/outdoor locations; check IP rating.
+ELEC-0193,Outdoor & Utility Lighting,50W Commercial LED Canopy Ceiling Light,,1 piece,Philips,,,,,Canopy light for suitable covered outdoor or commercial applications.
+ELEC-0194,Outdoor & Utility Lighting,100W Industrial LED High-Bay Luminaire,,1 piece,Wipro,,,,,High-bay LED luminaire for suitable ceiling height and mounting.
+ELEC-0195,Outdoor & Utility Lighting,150W Industrial LED High-Bay Luminaire,,1 piece,Philips,,,,,High-bay LED luminaire for suitable ceiling height and mounting.
+ELEC-0196,Outdoor & Utility Lighting,10W Outdoor Solar LED Wall Light,,1 piece,Wipro,,,,,"Solar wall light; verify panel, battery and sensor specifications."
+ELEC-0197,Outdoor & Utility Lighting,Flexible Outdoor LED Rope Light,,1 metre,Havells,,,,,"LED rope light; verify voltage, IP rating and compatible driver."
+ELEC-0198,Outdoor & Utility Lighting,Linear LED Tube Light Mounting Batten Fixture,,1 piece,Crompton,,,,,Fixture for compatible LED tube and wiring arrangement.
+ELEC-0199,Outdoor & Utility Lighting,Outdoor Street Light Pole Mounting Bracket,,1 piece,Havells,,,,,Mounting bracket for compatible streetlight and pole diameter.
+ELEC-0200,Outdoor & Utility Lighting,IP65 Weatherproof Outdoor Electrical Junction Box,,1 piece,Legrand,,,,,IP65-rated junction box for suitable outdoor electrical connections.

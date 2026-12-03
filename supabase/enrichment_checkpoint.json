@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2026-12-03T07:29:35.495Z",
+  "lastBatchId": "pipeline-014",
+  "completedSkus": [],
+  "stats": {
+    "totalProducts": 200,
+    "processed": 200,
+    "brandsVerified": 200,
+    "imagesFound": 0,
+    "imagesDownloaded": 0,
+    "imagesApproved": 0,
+    "manualReviewRequired": 200
+  }
+}

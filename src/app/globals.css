@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-space-grotesk), 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-surface {
+    @apply bg-white/95 dark:bg-volt-surface/90 backdrop-blur-xl border border-slate-200/80 dark:border-volt-border/70;
+  }
+
+  .volt-card {
+    @apply rounded-2xl bg-white dark:bg-volt-card/90 border border-slate-200/90 dark:border-volt-border/80 shadow-card transition-all duration-200;
+  }
+
+  .volt-input {
+    @apply w-full rounded-xl border border-slate-300 dark:border-volt-border bg-white dark:bg-volt-deep/80 px-3.5 py-2.5 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-volt-orange/40 focus:border-volt-orange transition;
+  }
+
+  .volt-label {
+    @apply block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5;
+  }
+}
